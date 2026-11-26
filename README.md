@@ -7,9 +7,11 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjI0LDQ4SDMyYTgsOCwwLDAsMC04LDhWMTkyYTE2LDE2LDAsMCwwLDE2LDE2SDIxNmExNiwxNiwwLDAsMCwxNi0xNlY1NkE4LDgsMCwwLDAsMjI0LDQ4Wm0tOCwxNDRINDBWNzQuMTlsODIuNTksNzUuNzFhOCw4LDAsMCwwLDEwLjgyLDBMMjE2LDc0LjE5VjE5MloiLz48L3N2Zz4=&logoColor=white)](mailto:knd.khoanguyen@gmail.com)
 [![CV](https://img.shields.io/badge/CV-2d2620?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjEzLjY2LDgyLjM0bC01Ni01NkE4LDgsMCwwLDAsMTUyLDI0SDU2QTE2LDE2LDAsMCwwLDQwLDQwVjIxNmExNiwxNiwwLDAsMCwxNiwxNkgyMDBhMTYsMTYsMCwwLDAsMTYtMTZWODhBOCw4LDAsMCwwLDIxMy42Niw4Mi4zNFpNMTYwLDE3Nkg5NmE4LDgsMCwwLDEsMC0xNmg2NGE4LDgsMCwwLDEsMCwxNlptMC0zMkg5NmE4LDgsMCwwLDEsMC0xNmg2NGE4LDgsMCwwLDEsMCwxNlptLTgtNTZWNDRsNDQsNDRaIi8+PC9zdmc+&logoColor=white)](https://khoadangnguyenn.info.vn/files/NguyenDangKhoaCV.pdf)
 
-AI Research Engineer in Robotics and Computer Vision at Hypmotion Co., Ltd.<br>
-Final-year Computer Science student at HCMUT (VNU-HCM).<br>
-Able to work in English and Japanese in international environments.
+Hi, I'm Khoa. I work on how robots see: turning camera and LiDAR data into maps that a robot can plan its path on.
+
+I'm an AI engineer in R&D at Hypmotion and a final-year Computer Science student at HCMUT (VNU-HCM). Since 2024 I've done research in the URA group with Assoc. Prof. Quan Thanh Tho. There I worked on bird's-eye-view mapping with VinFast, and on MARS, a small trajectory-prediction model that runs in 3.4 ms. I started out in math competitions, and I still enjoy problems that a clear argument can settle.
+
+Outside work I read a lot, and I keep learning about the universe and about how computers work underneath. I work in English and Japanese, and I'm always glad to talk about robots, research or a good book.
 
 ## Now
 
