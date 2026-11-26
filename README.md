@@ -1,53 +1,66 @@
-# About Me
-Hi, I’m Nguyen Dang Khoa <br>
-Junior Computer Science student at HCMUT - VNU <br>
-AI Researcher & Engineer with a strong passion for Computer Vision and Vision-Language Models <br>
-Proficient in Japanese and English, able to work in international environments <br>
-I enjoy exploring, learning, and applying technology to solve real-world problems.
+# Nguyen Dang Khoa
 
-# Languages
-![Vietnamese](https://img.shields.io/badge/Vietnamese-DA251D?style=for-the-badge&logo=https://flagcdn.com/w20/vn.png&logoColor=FFCD00)
-![English](https://img.shields.io/badge/English-00247D?style=for-the-badge&logo=https://flagcdn.com/w20/gb.png&logoColor=white)
-![Japanese](https://img.shields.io/badge/Japanese-FFFFFF?style=for-the-badge&logo=https://flagcdn.com/w20/jp.png&logoColor=BC002D)
-# Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**AI Engineer · Robotics & Computer Vision**
 
-# Projects
-### [Neuro-Symbolic RAG Framework](https://github.com/khoadangnguyenn/Neuro-Symbolic-RAG) (Apr 2026 - Jun 2026)
-* Architected a Neuro-Symbolic HybridDB to eliminate LLM hallucinations, integrating VectorDB (ChromaDB) for semantic retrieval and GraphDB (NetworkX) for causal topology and PageRank scoring.
-* Engineered a multi-stage retrieval pipeline using an Adaptive Domain Router, Gemma-1B for query expansion, Cross-Encoder reranking, and Steiner Tree subgraph extraction for high-precision contextual grounding.
-* Deployed a Dual-LLM orchestration pipeline (Qwen2.5 & Gemma 3) featuring a highly secure, isolated Python Sandbox Executor (Z3 Solver & SymPy) with strict module constraints for precise code generation.
-* **Tech:** Python, RAG, LLMs, ChromaDB, NetworkX, SymPy, Z3 Solver.
+[Portfolio](https://khoadangnguyenn.info.vn) · [LinkedIn](https://www.linkedin.com/in/khoadangnguyenn/) · [Email](mailto:knd.khoanguyen@gmail.com) · [CV](https://khoadangnguyenn.info.vn/files/NguyenDangKhoaCV.pdf)
 
-### [NeuroDrive-K: Path Planning for Autonomous Driving ](https://github.com/khoadangnguyenn/NeuroDrive-K) (Mar 2026 - May 2026)
-* Designing the hybrid architecture bridging Machine Learning, Bayesian Inference, Rule-based systems, dynamic Cost Maps.
-* Building the core Path Planning module via A∗ search, consistently maintaining a sub-35ms processing time for real-time navigation.
-* Training and fine-tuning XGBoost models, hitting 78.1% accuracy for traffic behavior prediction and an R2 of 0.9946 for dynamic risk scoring.
-* **Tech:** Python, A* Search, Bayesian Inference, Machine Learning (XGBoost).
+AI Research Engineer in Robotics and Computer Vision at Hypmotion Co., Ltd.<br>
+Final-year Computer Science student at HCMUT (VNU-HCM).<br>
+Able to work in English and Japanese in international environments.
 
-### [AI Agent for Video Retrieval](https://github.com/khoadangnguyenn/Video-Retrieval-AI-Agent) (Jul 2025 - Oct 2025)
-* Built a multimodal system for large-scale video retrieval using **visual embeddings** and **RAG**.
-* Designed a scalable backend for efficient search over national big data repositories.
-* **Tech:** PyTorch, Hugging Face, YOLO, Vector Database, RAG.
+## Now
 
-### [Chatbot AI for E-commerce](https://github.com/khoadangnguyenn/E-Commerce-Chatbot-AI) (Mar 2025 – Jun 2025)
-* Developed an NLP chatbot integrated with **Messenger, Zalo OA, and Telegram**.
-* Implemented vector-based product retrieval and affiliate link recommendations.
-* **Tech:** FastAPI, NLP, Vector Database.
+| When | Role | Where |
+| :--- | :--- | :--- |
+| Oct 2026 – present | AI Engineer, R&D | Hypmotion |
+| Feb 2024 – present | Student researcher | URA Research Group, HCMUT |
+| Feb – Jul 2026 | Research intern | EyeCode Tech |
+| 2023 – 2027 | B.Sc. Computer Science, GPA 3.4/4.0, top 10% | HCMUT, VNU-HCM |
 
-# Extracurricular & Awards
-* **SME Optimizer Solution** (Web3 & AI Ideathon): Designed an AI-based SME optimizer solution integrating Web3 for small business efficiency. Advanced to Semi-final round among top teams nationwide.
-* **Blockchain-integrated IoT System**: Built a multimodal AI system for large-scale video retrieval from a national big data repository, integrating
-visual embeddings, audio features, and RAG-based retrieval for accurate and efficient search.
+## Paper
 
-## Contact Me
+MARS: Lightweight Multi-Task Mamba for Joint Dynamic-Collision and Trajectory Prediction in Mapless Navigation<br>
+IAAA 2026, Springer LNNS (to appear). 3.398 ms inference on an RTX 4080S, the lowest among the backbones we compared.
+[Paper page](https://khoadangnguyenn.info.vn/publication/mars)
 
-| Method | Link |
-| :--- | :--- |
-| <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png" width="20"/> | [knd.khoanguyen@gmail.com](mailto:knd.khoanguyen@gmail.com) |
-| <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="20"/> | [Khoa Nguyen Dang](https://www.linkedin.com/in/khoadangnguyenn/) |
-| <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="20"/> | [Nguyễn Đăng Khoa](https://www.facebook.com/nguyen.dang.khoa.031005/) |
-| <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20"/> | [GitHub Profile](https://github.com/khoadangnguyenn) |
+## Selected projects
 
----
-[![](https://visitcount.itsvg.in/api?id=TianAn2411&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it does | Result | Links |
+| :--- | :--- | :--- | :--- |
+| VinBEVFusion (Jan – Oct 2026) | Bird's-eye-view lane and free-space maps from car cameras and LiDAR, on Vietnamese driving data. With VinFast. | 74.2% mIoU, 89.4% drivable-area IoU | [Page](https://khoadangnguyenn.info.vn/portfolio/vinbevfusion/) |
+| NeuroDrive-K (Jan – May 2026) | A driving planner that predicts behaviour and risk, applies safety rules and plans with A*. | 78.1% behaviour accuracy, R² 0.9946, A* under 35 ms | [Page](https://khoadangnguyenn.info.vn/portfolio/neurodrive-k/) · [Code](https://github.com/khoadangnguyenn/NeuroDrive-K) |
+| Neuro-Symbolic RAG (Mar – Jul 2026) | An LLM translates logic and physics questions, Z3 and SymPy solve them. | 22/25 (88%) physics problems, IEEE IJCNN 2026 EXACT round 1 | [Page](https://khoadangnguyenn.info.vn/portfolio/neuro-symbolic-rag/) · [Code](https://github.com/khoadangnguyenn/Neuro-Symbolic-RAG) |
+| D-LAPA feature analysis (Jun 2026) | Tests whether depth features help a robot policy model read a scene. | RGB R² 0.454 → 0.520 with depth features | [Page](https://khoadangnguyenn.info.vn/portfolio/d-lapa-feature-analysis/) · [Code](https://github.com/khoadangnguyenn/D-LAPA-Feature-Analysis) |
+| Video Retrieval AI Agent (Nov 2025 – Mar 2026) | Text-to-frame search over Vietnamese video with CLIP and FAISS. | | [Page](https://khoadangnguyenn.info.vn/portfolio/video-retrieval-ai-agent/) · [Code](https://github.com/khoadangnguyenn/Video-Retrieval-AI-Agent) |
+| EduCast AI (Mar 2026) | Predicts whether a student passes from lab-submission logs, with stacked gradient boosting. | | [Page](https://khoadangnguyenn.info.vn/portfolio/educast-ai/) · [Code](https://github.com/khoadangnguyenn/EduCast-AI) |
+
+All 15 projects, grouped by area: [khoadangnguyenn.info.vn/projects](https://khoadangnguyenn.info.vn/projects/)
+
+## Skills
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+Also: reinforcement learning (PPO), PX4 SITL, Gazebo, Isaac Lab, Azure DevOps.
+
+Languages: Vietnamese (native) · English (IELTS 6.5) · Japanese (JLPT N3)
+
+## Honors
+
+- Bach Khoa Innovation 2025, Top 40, university category (2025–26)
+- HCMUT "Good All-Round Student" (2024–25)
+- OISP Scholarship, semesters 1 and 2 (2024–25)
+- Web3 Ideathon, semi-finalist (2024–25)
+- OISP Presentation Contest, Top 10, team leader (2023–24)
+- City-level Mathematics Competition, Second Prize (2022–23)
+
+## Contact
+
+[knd.khoanguyen@gmail.com](mailto:knd.khoanguyen@gmail.com) · [LinkedIn](https://www.linkedin.com/in/khoadangnguyenn/) · [Facebook](https://www.facebook.com/nguyen.dang.khoa.031005/) · [Portfolio](https://khoadangnguyenn.info.vn)
